@@ -382,6 +382,13 @@
       backdrop-filter: blur(4px);
     }
 
+    /* 전·후 합본(wide) 카드는 좌상단 BEFORE 라벨과 겹치지 않게 배지를 왼쪽 아래로 */
+    .card-img-wrap.wide .card-tag {
+      top: auto;
+      bottom: 8px;
+      left: 8px;
+    }
+
     .card-body {
       padding: 10px 11px 12px;
     }
@@ -744,8 +751,8 @@
       { src: 'images/woomi-12-entry-mirror.jpg', site: 'woomi', cat: '주방·수납', title: '현관 거울 신발장 & 루버도어 반사', desc: '화이트 신발장 도어와 거울에 비친 루버도어, 현관 타일까지 이어지는 사선 샷' },
       { src: 'images/woomi-13-hall-perspective.jpg', site: 'woomi', cat: '벽체·몰딩', title: '복도 3D 패널 벽체 & 간접조명 원근', desc: '양쪽 3D 패널 벽체와 우물천장 간접조명이 깊어지는 복도 전체 원근 샷' },
       // 아산 배방 북수마을배방자이2차(배방자이2차) 84A타입 34평형 — 현대 L&C 보닥 S176 크림 화이트 시공 전·후
-      { src: 'images/bbxi-01.jpg', site: 'bbxi', cat: '도어·중문', title: '드레스룸 문틀 & 3짝 유리중문 프레임 (전·후)', desc: '전·후 비교 — 짙은 우드 문틀과 안쪽 3짝 유리중문 프레임을 현대 L&C 보닥 S176 크림 화이트로 통일' },
-      { src: 'images/bbxi-02.jpg', site: 'bbxi', cat: '도어·중문', title: '3짝 유리중문 & 문틀 정면 (전·후)', desc: '전·후 비교 — 환기구·손잡이·유리는 그대로 살리고 문 주변 프레임을 S176 크림 화이트로 마감' },
+      { src: 'images/bbxi-01.jpg', site: 'bbxi', cat: '도어·중문', title: '드레스룸 문틀 & 3짝 유리중문 도어 (전·후)', desc: '전·후 비교 — 우드 문틀과 안쪽 3짝 유리중문 프레임·도어 전면까지 현대 L&C 보닥 S176 크림 화이트로 랩핑' },
+      { src: 'images/bbxi-02.jpg', site: 'bbxi', cat: '도어·중문', title: '3짝 유리중문 도어 & 문틀 정면 (전·후)', desc: '전·후 비교 — 환기구·손잡이는 그대로 살리고 문틀과 유리 도어 3짝 전면까지 S176 크림 화이트로 랩핑' },
       { src: 'images/bbxi-03.jpg', site: 'bbxi', cat: '주방·수납', title: '냉장고장 상부장 & 알코브 프레임 (전·후)', desc: '전·후 비교 — 우드 냉장고장 상부장과 양옆 알코브 프레임, 환기구 주변까지 S176로 반듯하게' },
       { src: 'images/bbxi-04.jpg', site: 'bbxi', cat: '주방·수납', title: '양개 창고장 도어 & 외곽 프레임 (전·후)', desc: '전·후 비교 — 우드 양개 창고장 문짝과 상부 환기구 틀까지 크림 화이트로, 검정 손잡이 라인은 그대로' },
       { src: 'images/bbxi-05.jpg', site: 'bbxi', cat: '주방·수납', title: '발코니 창고장 2짝 & 좌측 창틀 (전·후)', desc: '전·후 비교 — 발코니 창고장 2짝 도어와 옆 창틀까지 한 톤으로 맞춘 현대 L&C S176 시공' },
@@ -757,7 +764,7 @@
       { src: 'images/bbxi-11.jpg', site: 'bbxi', cat: '도어·중문', title: '방문·문틀 & 안쪽 창호 (전·후)', desc: '전·후 비교 — 방문 문짝과 문틀은 물론 안쪽 창호 프레임까지 한 톤으로 마감' },
       { src: 'images/bbxi-12.jpg', site: 'bbxi', cat: '샷시·디테일', title: '방 4짝 창호 프레임 (전·후)', desc: '전·후 비교 — 전선과 스티커를 정리한 방, 4짝 창호 프레임과 창틀을 크림 화이트로' },
       { src: 'images/bbxi-13.jpg', site: 'bbxi', cat: '도어·중문', title: '방문·문틀 리폼 (전·후)', desc: '전·후 비교 — 짐을 모두 빼낸 방, 우드 방문과 문틀을 웜 크림 화이트로 단정하게' },
-      { src: 'images/bbxi-14.jpg', site: 'bbxi', cat: '주방·수납', title: '붙박이장 4도어 테두리 프레임 (전·후)', desc: '전·후 비교 — 유리 도어 붙박이장의 갈색 테두리 프레임을 벽면과 어우러지는 크림 화이트로' },
+      { src: 'images/bbxi-14.jpg', site: 'bbxi', cat: '주방·수납', title: '붙박이장 4짝 도어 전면 랩핑 (전·후)', desc: '전·후 비교 — 유리 도어 붙박이장의 테두리 프레임과 4짝 도어 전면 전체를 벽면과 어우러지는 크림 화이트로' },
       { src: 'images/bbxi-15.jpg', site: 'bbxi', cat: '샷시·디테일', title: '발코니 창호 & 수납장 도어 (전·후)', desc: '전·후 비교 — 방에서 이어지는 발코니 창호 프레임과 문 너머 수납장 도어까지 같은 톤' },
       { src: 'images/bbxi-16.jpg', site: 'bbxi', cat: '샷시·디테일', title: '발코니 창호 & 수납장, 우드 벤치 (전·후)', desc: '전·후 비교 — 현장 우드 벤치는 그대로 살리고, 창호와 수납장 도어를 S176로 정리' },
       { src: 'images/bbxi-17.jpg', site: 'bbxi', cat: '도어·중문', title: '발코니 3짝 슬라이딩 도어 (전·후)', desc: '전·후 비교 — 트랙 위 3짝 유리 슬라이딩 도어와 문틀을 크림 화이트로 새것처럼' },
