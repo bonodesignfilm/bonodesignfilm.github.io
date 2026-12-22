@@ -18,13 +18,12 @@
   <meta property="og:image:alt" content="보노디자인필름 공식 로고" />
   <meta property="og:locale" content="ko_KR" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="theme-color" content="#F6F4EF" />
+  <meta name="theme-color" content="#F6F3EC" />
   <link rel="icon" type="image/png" sizes="192x192" href="favicon.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@400;700&amp;family=Barlow+Condensed:wght@600;700&amp;display=swap" />
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400&amp;family=Gowun+Dodum&amp;family=Jost:wght@300;400&amp;display=swap" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -47,30 +46,46 @@
   }
   </script>
   <style>
+
     :root {
-      --bg: #F6F4EF;
-      --surface: #FFFFFF;
-      --surface-alt: #EFECE5;
-      --ink: #1D1C1A;
-      --muted: #6B665E;
-      --accent: #8C6D46;
-      --accent-soft: rgba(140, 109, 70, 0.12);
-      --border: #E4DFD5;
-      --shadow: 0 8px 24px rgba(29, 28, 26, 0.06);
-      --radius: 14px;
+      --bg: #F6F3EC;
+      --surface: #FCFAF5;
+      --surface-alt: #EFE9DE;
+      --ink: #2E251D;
+      --muted: #6B6053;
+      --accent: #7A5C38;
+      --accent-soft: rgba(140, 109, 70, 0.08);
+      --border: #E6DED2;
+      --line: #E6DED2;
+      --btn-bg: #4A3B2E;
+      --btn-fg: #F8F4EC;
+      --btn-line: #D9CDBB;
+      --pill-active-bg: #3D2E22;
+      --pill-active-fg: #F8F4EC;
+      --tag-bg: rgba(46, 37, 29, 0.68);
+      --radius: 10px;
+      --font-serif: 'Gowun Batang', 'Hahmlet', Georgia, serif;
+      --font-sans: 'Gowun Dodum', 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-latin: 'Jost', 'Gowun Dodum', sans-serif;
     }
 
     @media (prefers-color-scheme: dark) {
       :root {
-        --bg: #151513;
-        --surface: #1E1D1A;
-        --surface-alt: #272521;
-        --ink: #F2EFE9;
-        --muted: #A39D92;
-        --accent: #C79F6B;
-        --accent-soft: rgba(199, 159, 107, 0.16);
-        --border: #2F2C26;
-        --shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+        --bg: #191613;
+        --surface: #211E19;
+        --surface-alt: #2A2620;
+        --ink: #EFE9DF;
+        --muted: #A89C8B;
+        --accent: #C9AA7E;
+        --accent-soft: rgba(201, 170, 126, 0.12);
+        --border: #352F28;
+        --line: #352F28;
+        --btn-bg: #D9C3A3;
+        --btn-fg: #241C15;
+        --btn-line: #4C4337;
+        --pill-active-bg: #D9C3A3;
+        --pill-active-fg: #241C15;
+        --tag-bg: rgba(15, 13, 11, 0.66);
       }
     }
 
@@ -79,67 +94,50 @@
       -webkit-tap-highlight-color: transparent;
     }
 
+    h1, h2, h3, h4, strong, b { font-weight: 400; }
+
     html, body {
       margin: 0;
       padding: 0;
       background: var(--bg);
       color: var(--ink);
-      font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
-      line-height: 1.55;
+      font-family: var(--font-sans);
+      font-weight: 400;
+      font-size: 15px;
+      line-height: 1.75;
+      letter-spacing: 0.01em;
       overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
     }
 
     .wrap {
       max-width: 1040px;
       margin: 0 auto;
-      padding: 20px 18px calc(36px + env(safe-area-inset-bottom));
+      padding: 0 20px calc(44px + env(safe-area-inset-bottom));
     }
 
-    /* Hero */
+    /* ── Hero: 여백이 숨 쉬는 오픈 에디토리얼 헤더 (카드 박스 없음) ── */
     .hero {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 26px 22px;
-      box-shadow: var(--shadow);
-      position: relative;
-      overflow: hidden;
-    }
-
-    .hero-eyebrow {
-      font-family: 'Barlow Condensed', 'Pretendard', sans-serif;
-      font-size: 12px;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      color: var(--accent);
-      font-weight: 700;
-      margin-bottom: 6px;
-    }
-
-    .hero h1 {
-      font-family: 'Hahmlet', 'Pretendard', serif;
-      font-size: 26px;
-      font-weight: 700;
-      margin: 0 0 8px;
-      letter-spacing: -0.02em;
-    }
-
-    .brand-row {
-      display: flex;
-      align-items: center;
-      gap: 13px;
-      margin-bottom: 14px;
+      background: transparent;
+      border: 0;
+      border-bottom: 1px solid var(--line);
+      border-radius: 0;
+      box-shadow: none;
+      padding: 46px 0 36px;
+      text-align: center;
     }
 
     .brand-logo {
-      display: block;
-      flex: 0 0 44px;
-      width: 44px;
-      height: 44px;
+      display: inline-block;
+      width: 72px;
+      height: 72px;
       border-radius: 50%;
       overflow: hidden;
-      border: 1px solid var(--border);
+      border: 1px solid var(--line);
       background: #F5F1E8;
+      margin: 0 0 18px;
+      vertical-align: middle;
     }
 
     .brand-logo img {
@@ -150,44 +148,54 @@
       transform: translateY(11.7%) scale(1.7);
     }
 
-    .brand-text {
-      min-width: 0;
+    .hero-eyebrow {
+      font-family: var(--font-latin);
+      font-size: 12px;
+      font-weight: 300;
+      letter-spacing: 0.24em;
+      padding-left: 0.24em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin: 0 0 12px;
     }
 
-    .hero .brand-row .hero-eyebrow {
-      margin-bottom: 2px;
-    }
-
-    .hero .brand-row h1 {
-      margin: 0;
-      line-height: 1.2;
+    .hero h1 {
+      font-family: var(--font-serif);
+      font-size: 30px;
+      font-weight: 400;
+      letter-spacing: 0.09em;
+      padding-left: 0.09em;
+      line-height: 1.4;
+      color: var(--ink);
+      margin: 0 0 18px;
     }
 
     .hero-sub {
+      font-family: var(--font-sans);
       font-size: 14px;
+      font-weight: 400;
+      line-height: 2;
+      letter-spacing: 0.015em;
       color: var(--muted);
-      margin: 0 0 16px;
+      margin: 0 auto 18px;
+      max-width: 660px;
+      word-break: keep-all;
     }
 
-    .badges {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 7px;
-      margin-bottom: 18px;
-    }
-
-    .badge {
+    .hero-meta {
       font-size: 12px;
-      font-weight: 600;
-      padding: 5px 10px;
-      border-radius: 999px;
-      background: var(--accent-soft);
+      line-height: 1.9;
+      letter-spacing: 0.03em;
       color: var(--accent);
+      margin: 0 auto 26px;
+      max-width: 640px;
+      word-break: keep-all;
     }
 
     .cta-row {
       display: flex;
       flex-wrap: wrap;
+      justify-content: center;
       gap: 10px;
     }
 
@@ -195,99 +203,95 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 6px;
-      padding: 12px 16px;
-      border-radius: 12px;
-      font-size: 14px;
-      font-weight: 600;
+      width: auto;
+      flex: 0 0 auto;
+      min-height: 46px;
+      padding: 11px 26px;
+      border-radius: 999px;
+      font-family: var(--font-sans);
+      font-size: 13px;
+      font-weight: 400;
+      letter-spacing: 0.05em;
+      line-height: 1.4;
       text-decoration: none;
       cursor: pointer;
       border: 1px solid transparent;
-      transition: transform 0.12s ease, opacity 0.12s ease;
+      transition: background 0.15s ease, border-color 0.15s ease, opacity 0.15s ease, transform 0.12s ease;
     }
 
-    .btn:active {
-      transform: scale(0.98);
-    }
+    .btn:active { transform: scale(0.98); }
+    .btn-primary { background: var(--btn-bg); color: var(--btn-fg); border-color: var(--btn-bg); }
+    .btn-primary:hover { opacity: 0.9; }
+    .btn-secondary { background: transparent; color: var(--ink); border-color: var(--btn-line); }
+    .btn-secondary:hover { background: var(--accent-soft); }
 
-    .btn-primary {
-      background: var(--accent);
-      color: #FFFFFF;
-      flex: 1 1 180px;
-    }
-
-    .btn-secondary {
-      background: var(--surface-alt);
-      color: var(--ink);
-      border-color: var(--border);
-      flex: 1 1 160px;
-    }
-
-    /* Section Header */
+    /* ── Section headings ── */
     .section-head {
       display: flex;
       align-items: baseline;
       justify-content: space-between;
-      margin: 28px 0 12px;
-      gap: 12px;
+      margin: 38px 0 10px;
+      gap: 14px;
     }
 
     .section-title {
-      font-family: 'Hahmlet', 'Pretendard', serif;
-      font-size: 19px;
-      font-weight: 700;
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 400;
+      line-height: 1.55;
+      letter-spacing: 0.015em;
       margin: 0;
+      color: var(--ink);
+      word-break: keep-all;
     }
 
     .section-count {
-      font-size: 13px;
+      font-size: 12.5px;
+      letter-spacing: 0.03em;
       color: var(--muted);
+      white-space: nowrap;
     }
 
-    .portfolio-head {
-      align-items: flex-end;
-    }
-
-    .portfolio-head .section-title {
-      font-size: 18px;
-      line-height: 1.35;
-    }
+    .portfolio-head { align-items: flex-end; margin-top: 34px; }
+    .portfolio-head .section-title { font-size: 18.5px; line-height: 1.55; }
 
     .section-sub {
-      font-size: 13px;
+      font-size: 12.5px;
+      line-height: 1.95;
+      letter-spacing: 0.01em;
       color: var(--muted);
-      margin: -4px 0 12px;
+      margin: 0 0 18px;
+      word-break: keep-all;
     }
 
+    /* ── Project sites: 둥근 박스 대신 얇은 위아래 선으로 숨 쉬게 ── */
     .project-box {
       display: flex;
       flex-wrap: wrap;
-      align-items: center;
-      gap: 6px 8px;
-      background: var(--accent-soft);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 10px 13px;
-      margin-bottom: 14px;
+      align-items: flex-start;
+      gap: 8px 20px;
+      background: transparent;
+      border: 0;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      border-radius: 0;
+      padding: 15px 2px;
+      margin: 0 0 24px;
       font-size: 12.5px;
+      line-height: 1.9;
       color: var(--ink);
     }
 
     .project-label {
-      font-size: 11px;
-      font-weight: 700;
+      flex: 0 0 auto;
+      font-size: 11.5px;
+      font-weight: 400;
+      letter-spacing: 0.14em;
       color: var(--accent);
-      background: var(--surface);
-      padding: 2px 8px;
-      border-radius: 999px;
-    }
-
-    .project-box strong {
-      font-weight: 700;
-    }
-
-    .project-addr {
-      color: var(--muted);
+      background: transparent;
+      padding: 0;
+      border-radius: 0;
+      line-height: 2.1;
     }
 
     .project-sites {
@@ -295,62 +299,60 @@
       flex-direction: column;
       gap: 4px;
       min-width: 0;
+      flex: 1 1 260px;
     }
 
-    .project-sites p {
-      margin: 0;
-    }
+    .project-sites p { margin: 0; }
+    .project-sites strong { font-weight: 400; color: var(--ink); }
+    .project-addr { color: var(--muted); }
 
     .filter-label {
       font-size: 11.5px;
-      font-weight: 700;
+      font-weight: 400;
+      letter-spacing: 0.14em;
       color: var(--accent);
-      margin: 0 0 5px 2px;
-      letter-spacing: 0.04em;
+      margin: 0 0 8px 2px;
     }
 
-    .filters + .filter-label {
-      margin-top: 10px;
-    }
+    .filters + .filter-label { margin-top: 16px; }
 
-    /* Filter Pills */
-    .filters-wrap {
-      min-width: 0;
-      margin-bottom: 16px;
-    }
+    /* Filter pills */
+    .filters-wrap { min-width: 0; margin-bottom: 22px; }
 
     .filters {
       display: flex;
-      gap: 8px;
+      gap: 7px;
       overflow-x: auto;
       padding-bottom: 4px;
       scrollbar-width: none;
     }
 
-    .filters::-webkit-scrollbar {
-      display: none;
-    }
+    .filters::-webkit-scrollbar { display: none; }
 
     .filter-btn {
       flex: 0 0 auto;
       border: 1px solid var(--border);
-      background: var(--surface);
+      background: transparent;
       color: var(--muted);
-      padding: 8px 14px;
+      padding: 10px 16px;
+      min-height: 44px;
       border-radius: 999px;
-      font-size: 13px;
-      font-weight: 600;
+      font-family: var(--font-sans);
+      font-size: 12.5px;
+      font-weight: 400;
+      letter-spacing: 0.02em;
+      line-height: 1.4;
       cursor: pointer;
-      font-family: inherit;
+      transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
     }
 
     .filter-btn.active {
-      background: var(--ink);
-      color: var(--surface);
-      border-color: var(--ink);
+      background: var(--pill-active-bg);
+      color: var(--pill-active-fg);
+      border-color: var(--pill-active-bg);
     }
 
-    /* Gallery Grid */
+    /* Gallery grid */
     .grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -358,16 +360,16 @@
     }
 
     @media (min-width: 720px) {
-      .hero {
-        padding: 34px 32px;
-      }
-      .hero h1 {
-        font-size: 32px;
-      }
-      .grid {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 16px;
-      }
+      .hero { padding: 64px 0 46px; }
+      .brand-logo { width: 80px; height: 80px; margin-bottom: 22px; }
+      .hero-eyebrow { font-size: 12.5px; }
+      .hero h1 { font-size: 40px; letter-spacing: 0.1em; padding-left: 0.1em; margin-bottom: 22px; }
+      .hero-sub { font-size: 15px; line-height: 2.05; margin-bottom: 20px; }
+      .hero-meta { font-size: 12.5px; margin-bottom: 30px; }
+      .grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+      .section-title { font-size: 22px; }
+      .portfolio-head .section-title { font-size: 20px; }
+      .section-sub { font-size: 13px; }
     }
 
     .card {
@@ -378,13 +380,11 @@
       cursor: pointer;
       display: flex;
       flex-direction: column;
-      box-shadow: 0 2px 10px rgba(0,0,0,0.03);
+      box-shadow: none;
       transition: transform 0.14s ease;
     }
 
-    .card:active {
-      transform: scale(0.985);
-    }
+    .card:active { transform: scale(0.985); }
 
     .card-img-wrap {
       aspect-ratio: 4 / 5;
@@ -401,66 +401,60 @@
     }
 
     /* 전·후 합본(가로 3:2) 카드는 전체 이미지가 보이게 */
-    .card-img-wrap.wide {
-      aspect-ratio: 3 / 2;
-    }
-
-    .card-img-wrap.wide img {
-      object-fit: contain;
-    }
+    .card-img-wrap.wide { aspect-ratio: 3 / 2; }
+    .card-img-wrap.wide img { object-fit: contain; }
 
     .card-tag {
       position: absolute;
       top: 8px;
       left: 8px;
-      background: rgba(21, 21, 19, 0.72);
-      color: #F6F4EF;
-      font-size: 11px;
-      font-weight: 600;
+      background: var(--tag-bg);
+      color: #F7F2E9;
+      font-size: 10.5px;
+      font-weight: 400;
+      letter-spacing: 0.02em;
       padding: 3px 8px;
-      border-radius: 6px;
+      border-radius: 5px;
       backdrop-filter: blur(4px);
     }
 
     /* 전·후 합본(wide) 카드는 좌상단 BEFORE 라벨과 겹치지 않게 배지를 왼쪽 아래로 */
-    .card-img-wrap.wide .card-tag {
-      top: auto;
-      bottom: 8px;
-      left: 8px;
-    }
+    .card-img-wrap.wide .card-tag { top: auto; bottom: 8px; left: 8px; }
 
-    .card-body {
-      padding: 10px 11px 12px;
+    .card-body { padding: 12px 12px 14px; }
+
+    .card-site {
+      display: inline-block;
+      max-width: 100%;
+      font-size: 10.5px;
+      font-weight: 400;
+      line-height: 1.4;
+      letter-spacing: 0.02em;
+      color: var(--accent);
+      margin: 0 0 5px;
     }
 
     .card-title {
+      font-family: var(--font-serif);
       font-size: 13.5px;
-      font-weight: 700;
-      margin: 0 0 3px;
-      letter-spacing: -0.01em;
+      font-weight: 400;
+      line-height: 1.6;
+      margin: 0 0 4px;
+      letter-spacing: 0;
+      color: var(--ink);
+      word-break: keep-all;
     }
 
     .card-desc {
-      font-size: 12px;
+      font-size: 11.5px;
+      line-height: 1.75;
       color: var(--muted);
       margin: 0;
       display: -webkit-box;
       -webkit-line-clamp: 2;
       -webkit-box-orient: vertical;
       overflow: hidden;
-    }
-
-    .card-site {
-      display: inline-block;
-      max-width: 100%;
-      font-size: 10.5px;
-      font-weight: 700;
-      line-height: 1.35;
-      color: var(--accent);
-      background: var(--accent-soft);
-      border-radius: 5px;
-      padding: 2px 5px;
-      margin: 0 0 4px;
+      word-break: keep-all;
     }
 
     /* Promises & Services */
@@ -472,70 +466,79 @@
     }
 
     @media (min-width: 720px) {
-      .info-grid {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-      }
+      .info-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
     }
 
     .info-box {
-      background: var(--surface);
+      background: transparent;
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 16px;
+      padding: 20px 18px;
     }
 
     .info-box h3 {
+      font-family: var(--font-serif);
       font-size: 15px;
-      margin: 0 0 6px;
-      color: var(--accent);
+      font-weight: 400;
+      letter-spacing: 0.02em;
+      margin: 0 0 8px;
+      color: var(--ink);
     }
 
     .info-box p {
-      font-size: 13px;
+      font-size: 12.5px;
+      line-height: 1.9;
       color: var(--muted);
       margin: 0;
+      word-break: keep-all;
     }
 
     /* Footer / Contact */
     .contact-card {
-      margin-top: 24px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 20px;
+      margin-top: 32px;
+      background: transparent;
+      border: 0;
+      border-top: 1px solid var(--line);
+      border-radius: 0;
+      padding: 28px 0 0;
     }
+
+    .contact-card .section-title { margin-bottom: 14px; }
 
     .contact-row {
       display: flex;
       flex-direction: column;
-      gap: 8px;
-      font-size: 14px;
-      margin-bottom: 16px;
+      gap: 6px;
+      font-size: 13px;
+      line-height: 1.9;
+      margin-bottom: 20px;
     }
 
     .contact-item strong {
       display: inline-block;
-      min-width: 72px;
-      color: var(--muted);
-      font-weight: 600;
+      min-width: 76px;
+      color: var(--accent);
+      font-weight: 400;
+      letter-spacing: 0.04em;
     }
+
+    .contact-card .cta-row { justify-content: flex-start; }
 
     /* Lightbox */
     .lightbox {
       position: fixed;
       inset: 0;
-      background: rgba(15, 15, 13, 0.92);
+      background: rgba(20, 17, 14, 0.93);
       z-index: 100;
       display: none;
       flex-direction: column;
       justify-content: space-between;
       padding: 16px 16px calc(20px + env(safe-area-inset-bottom));
-      color: #F6F4EF;
+      color: #F6F3EC;
+      font-family: var(--font-sans);
     }
 
-    .lightbox.open {
-      display: flex;
-    }
+    .lightbox.open { display: flex; }
 
     .lb-top {
       display: flex;
@@ -545,18 +548,20 @@
 
     .lb-cat {
       font-size: 12px;
-      color: #C79F6B;
-      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: #D2B48C;
+      font-weight: 400;
     }
 
     .lb-close {
-      background: rgba(255,255,255,0.14);
+      background: rgba(255, 255, 255, 0.12);
       color: #fff;
       border: none;
-      border-radius: 999px;
-      width: 36px;
-      height: 36px;
-      font-size: 18px;
+      border-radius: 50%;
+      width: 40px;
+      height: 40px;
+      font-size: 16px;
+      font-weight: 400;
       cursor: pointer;
     }
 
@@ -573,7 +578,7 @@
       max-width: 100%;
       max-height: 100%;
       object-fit: contain;
-      border-radius: 10px;
+      border-radius: 8px;
     }
 
     .lb-bottom {
@@ -585,37 +590,40 @@
 
     .lb-place {
       font-size: 11.5px;
-      font-weight: 600;
-      color: #C79F6B;
-      margin: 0 0 3px;
+      letter-spacing: 0.02em;
+      font-weight: 400;
+      color: #D2B48C;
+      margin: 0 0 4px;
     }
 
     .lb-title {
-      font-size: 16px;
-      font-weight: 700;
+      font-family: var(--font-serif);
+      font-size: 17px;
+      font-weight: 400;
+      line-height: 1.5;
       margin: 0 0 4px;
     }
 
     .lb-desc {
-      font-size: 13px;
-      color: #C9C4BA;
+      font-size: 12.5px;
+      line-height: 1.75;
+      color: #C9C2B6;
       margin: 0;
     }
 
-    .lb-nav {
-      display: flex;
-      gap: 8px;
-      flex-shrink: 0;
-    }
+    .lb-nav { display: flex; gap: 8px; flex-shrink: 0; }
 
     .lb-nav button {
-      background: rgba(255,255,255,0.15);
+      background: rgba(255, 255, 255, 0.12);
       color: #fff;
       border: none;
-      border-radius: 10px;
-      padding: 10px 14px;
-      font-size: 14px;
-      font-weight: 600;
+      border-radius: 999px;
+      padding: 10px 16px;
+      min-height: 44px;
+      font-family: var(--font-sans);
+      font-size: 13px;
+      font-weight: 400;
+      letter-spacing: 0.03em;
       cursor: pointer;
     }
   </style>
@@ -623,23 +631,14 @@
 <body>
   <div class="wrap">
     <section class="hero">
-      <div class="brand-row">
-        <span class="brand-logo"><img src="images/bono-logo.jpg" alt="보노디자인필름 로고" width="44" height="44" /></span>
-        <div class="brand-text">
-          <div class="hero-eyebrow">BONO DESIGN FILM</div>
-          <h1>보노디자인필름</h1>
-        </div>
-      </div>
-      <p class="hero-sub">아산·천안 인테리어필름 시공 전문. 싱크대·샷시·도어·상업공간·목공필름까지 새 공간처럼 정밀하게 마감합니다.</p>
-      <div class="badges">
-        <span class="badge">실내건축기능사 보유</span>
-        <span class="badge">2년 무상 A/S</span>
-        <span class="badge">무료 방문 견적</span>
-        <span class="badge">주거·상업·관공서 시공</span>
-      </div>
+      <span class="brand-logo"><img src="images/bono-logo.jpg" alt="보노디자인필름 로고" width="72" height="72" /></span>
+      <p class="hero-eyebrow">BONO DESIGN FILM</p>
+      <h1>보노디자인필름</h1>
+      <p class="hero-sub">아산·천안 인테리어필름 시공<br />싱크대부터 샷시·도어·상업공간까지, 오래 머무는 공간을 따뜻하게 새로 입힙니다.</p>
+      <p class="hero-meta">실내건축기능사 보유 · 2년 무상 A/S · 무료 방문 견적 · 주거·상업·관공서 시공</p>
       <div class="cta-row">
-        <a class="btn btn-primary" href="tel:01035333108">📞 무료 방문견적 전화상담</a>
-        <a class="btn btn-secondary" href="https://www.instagram.com/bonodesignfilm/">📷 인스타그램 보기</a>
+        <a class="btn btn-primary" href="tel:01035333108">무료 방문견적 전화상담</a>
+        <a class="btn btn-secondary" href="https://www.instagram.com/bonodesignfilm/">인스타그램 보기</a>
       </div>
     </section>
 
@@ -694,14 +693,14 @@
     </div>
 
     <section class="contact-card">
-      <h2 class="section-title" style="margin-bottom: 12px;">오시는 길 · 상담 안내</h2>
+      <h2 class="section-title">오시는 길 · 상담 안내</h2>
       <div class="contact-row">
         <div class="contact-item"><strong>매장 주소</strong> 충남 아산시 배방읍 배방로 239-27, 102호</div>
         <div class="contact-item"><strong>운영 시간</strong> 매일 08:00 – 22:00 (명절·여름휴가 제외)</div>
         <div class="contact-item"><strong>대표 번호</strong> 010-3533-3108 (샘플북 지참 무료 방문견적)</div>
       </div>
       <div class="cta-row">
-        <a class="btn btn-primary" href="tel:01035333108">📞 010-3533-3108 바로 걸기</a>
+        <a class="btn btn-primary" href="tel:01035333108">010-3533-3108 바로 걸기</a>
       </div>
     </section>
   </div>
