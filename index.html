@@ -14,12 +14,13 @@
   <meta property="og:title" content="보노디자인필름 | 아산·천안 인테리어필름 시공 포트폴리오" />
   <meta property="og:description" content="아산·천안 인테리어필름 시공 전문. 배방 한성필하우스 테라스인포레(테라스포레), 천안 성거 북천안자이포레스트(성거 자이포레스트) 84타입 34평형, 천안 청당 버들마을우미린(청당 우미린) 145C 타입 44평형, 아산 배방 북수마을배방자이2차(배방자이2차) 84A타입 34평형 현대 L&C S176 시공 전·후 사례 수록. 천안 청당 인테리어필름, 청당 우미린 145C, 아산 인테리어필름 시공 전후 사진까지. 싱크대·샷시·도어·상업공간·목공필름까지 정밀 시공. 실내건축기능사 보유 · 2년 무상 A/S · 무료 방문견적." />
   <meta property="og:url" content="https://bonodesignfilm.github.io/" />
-  <meta property="og:image" content="https://bonodesignfilm.github.io/images/kitchen-full.jpg" />
-  <meta property="og:image:alt" content="배방 한성필하우스 테라스인포레(테라스포레) 주방 시공 사례" />
+  <meta property="og:image" content="https://bonodesignfilm.github.io/images/bono-logo.jpg" />
+  <meta property="og:image:alt" content="보노디자인필름 공식 로고" />
   <meta property="og:locale" content="ko_KR" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="theme-color" content="#F6F4EF" />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%238C6D46'/%3E%3Ctext x='50' y='72' font-size='62' font-family='sans-serif' font-weight='bold' text-anchor='middle' fill='%23FFFFFF'%3EB%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" type="image/png" sizes="192x192" href="favicon.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@400;700&amp;family=Barlow+Condensed:wght@600;700&amp;display=swap" />
@@ -121,6 +122,45 @@
       font-weight: 700;
       margin: 0 0 8px;
       letter-spacing: -0.02em;
+    }
+
+    .brand-row {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      margin-bottom: 14px;
+    }
+
+    .brand-logo {
+      display: block;
+      flex: 0 0 44px;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: #F5F1E8;
+    }
+
+    .brand-logo img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transform: translateY(11.7%) scale(1.7);
+    }
+
+    .brand-text {
+      min-width: 0;
+    }
+
+    .hero .brand-row .hero-eyebrow {
+      margin-bottom: 2px;
+    }
+
+    .hero .brand-row h1 {
+      margin: 0;
+      line-height: 1.2;
     }
 
     .hero-sub {
@@ -583,8 +623,13 @@
 <body>
   <div class="wrap">
     <section class="hero">
-      <div class="hero-eyebrow">BONO DESIGN FILM</div>
-      <h1>보노디자인필름</h1>
+      <div class="brand-row">
+        <span class="brand-logo"><img src="images/bono-logo.jpg" alt="보노디자인필름 로고" width="44" height="44" /></span>
+        <div class="brand-text">
+          <div class="hero-eyebrow">BONO DESIGN FILM</div>
+          <h1>보노디자인필름</h1>
+        </div>
+      </div>
       <p class="hero-sub">아산·천안 인테리어필름 시공 전문. 싱크대·샷시·도어·상업공간·목공필름까지 새 공간처럼 정밀하게 마감합니다.</p>
       <div class="badges">
         <span class="badge">실내건축기능사 보유</span>
