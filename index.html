@@ -360,6 +360,15 @@
       display: block;
     }
 
+    /* 전·후 합본(가로 3:2) 카드는 전체 이미지가 보이게 */
+    .card-img-wrap.wide {
+      aspect-ratio: 3 / 2;
+    }
+
+    .card-img-wrap.wide img {
+      object-fit: contain;
+    }
+
     .card-tag {
       position: absolute;
       top: 8px;
@@ -682,7 +691,8 @@
       },
       bbxi: {
         label: '배방자이2차 84A타입',
-        full: '아산 배방 북수마을배방자이2차 84A타입 34평형 (현대 L&C S176 시공 전·후)'
+        full: '아산 배방 북수마을배방자이2차 84A타입 34평형 (현대 L&C S176 시공 전·후)',
+        wide: true
       }
     };
     const CAT_ORDER = ['주방·수납', '벽체·몰딩', '도어·중문', '샷시·디테일'];
@@ -789,7 +799,7 @@
       countLabel.textContent = `총 ${filtered.length}건`;
       gallery.innerHTML = filtered.map((item, idx) => `
         <article class="card" data-idx="${idx}">
-          <div class="card-img-wrap">
+          <div class="card-img-wrap${SITES[item.site].wide ? ' wide' : ''}">
             <img src="${item.src}" alt="${item.title} — ${SITES[item.site].full} 시공" loading="lazy" />
             <span class="card-tag">${item.cat}</span>
           </div>
