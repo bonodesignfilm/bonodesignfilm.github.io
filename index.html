@@ -4,15 +4,15 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>보노디자인필름 | 아산·천안 인테리어필름 시공 포트폴리오</title>
-  <meta name="description" content="아산·천안 인테리어필름 시공 전문 보노디자인필름. 싱크대·샷시·도어·상업공간·목공필름까지 새 공간처럼 정밀하게 마감합니다. 배방 한성필하우스 테라스인포레(테라스포레) 전체 시공 사례 수록. 실내건축기능사 보유, 2년 무상 A/S, 무료 방문 견적." />
-  <meta name="keywords" content="인테리어필름, 아산 인테리어필름, 천안 인테리어필름, 아산 배방 인테리어필름, 배방 한성필하우스 테라스인포레, 한성필하우스 테라스포레, 테라스포레, 테라스인포레, 배방 아파트 인테리어필름, 싱크대 리폼, 샷시 필름, 도어 필름, 웨인스코팅, 보노디자인필름" />
+  <meta name="description" content="아산·천안 인테리어필름 시공 전문 보노디자인필름. 싱크대·샷시·도어·상업공간·목공필름까지 새 공간처럼 정밀하게 마감합니다. 배방 한성필하우스 테라스인포레(테라스포레)와 천안 성거 북천안자이포레스트(성거 자이포레스트) 84타입 34평형 전체 시공 사례 수록. 실내건축기능사 보유, 2년 무상 A/S, 무료 방문 견적." />
+  <meta name="keywords" content="인테리어필름, 아산 인테리어필름, 천안 인테리어필름, 천안 성거 인테리어필름, 성거 인테리어필름, 아산 배방 인테리어필름, 배방 한성필하우스 테라스인포레, 한성필하우스 테라스포레, 테라스포레, 테라스인포레, 북천안자이포레스트, 성거 자이포레스트, 성거 자이포레스트 84타입, 자이포레스트 인테리어필름, 배방 아파트 인테리어필름, 천안 성거 아파트 인테리어필름, 싱크대 리폼, 샷시 필름, 도어 필름, 웨인스코팅, 보노디자인필름" />
   <meta name="author" content="보노디자인필름" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://bonodesignfilm.github.io/" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="보노디자인필름" />
   <meta property="og:title" content="보노디자인필름 | 아산·천안 인테리어필름 시공 포트폴리오" />
-  <meta property="og:description" content="아산·천안 인테리어필름 시공 전문. 배방 한성필하우스 테라스인포레(테라스포레) 전체 시공 사례 수록. 싱크대·샷시·도어·상업공간·목공필름까지 정밀 시공. 실내건축기능사 보유 · 2년 무상 A/S · 무료 방문견적." />
+  <meta property="og:description" content="아산·천안 인테리어필름 시공 전문. 배방 한성필하우스 테라스인포레(테라스포레), 천안 성거 북천안자이포레스트(성거 자이포레스트) 84타입 34평형 전체 시공 사례 수록. 싱크대·샷시·도어·상업공간·목공필름까지 정밀 시공. 실내건축기능사 보유 · 2년 무상 A/S · 무료 방문견적." />
   <meta property="og:url" content="https://bonodesignfilm.github.io/" />
   <meta property="og:image" content="https://bonodesignfilm.github.io/images/kitchen-full.jpg" />
   <meta property="og:image:alt" content="배방 한성필하우스 테라스인포레(테라스포레) 주방 시공 사례" />
@@ -41,7 +41,7 @@
     },
     "openingHours": "Mo-Su 08:00-22:00",
     "areaServed": ["아산시", "천안시"],
-    "description": "아산·천안 인테리어필름 시공 전문. 싱크대·샷시·도어·상업공간·목공필름 시공. 배방 한성필하우스 테라스인포레(테라스포레) 전체 시공 사례 수록.",
+    "description": "아산·천안 인테리어필름 시공 전문. 싱크대·샷시·도어·상업공간·목공필름 시공. 배방 한성필하우스 테라스인포레(테라스포레), 천안 성거 북천안자이포레스트(성거 자이포레스트) 84타입 34평형 전체 시공 사례 수록.",
     "sameAs": ["https://www.instagram.com/bonodesignfilm/"]
   }
   </script>
@@ -248,6 +248,29 @@
 
     .project-addr {
       color: var(--muted);
+    }
+
+    .project-sites {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      min-width: 0;
+    }
+
+    .project-sites p {
+      margin: 0;
+    }
+
+    .filter-label {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--accent);
+      margin: 0 0 5px 2px;
+      letter-spacing: 0.04em;
+    }
+
+    .filters + .filter-label {
+      margin-top: 10px;
     }
 
     /* Filter Pills */
@@ -560,23 +583,28 @@
     </section>
 
     <div class="section-head portfolio-head">
-      <h2 class="section-title">아산 배방 한성필하우스 테라스인포레(테라스포레) 전체 시공 사례</h2>
-      <span class="section-count" id="countLabel">총 16건</span>
+      <h2 class="section-title">아산 배방 · 천안 성거 인테리어필름 시공 사례</h2>
+      <span class="section-count" id="countLabel">총 30건</span>
     </div>
-    <p class="section-sub">아산 배방 배방로 78, 한성필하우스 테라스포레로도 불리는 배방 한성필하우스 테라스인포레의 복층 계단·주방·벽체·도어·샷시 시공 사진입니다.</p>
+    <p class="section-sub">아산 배방 한성필하우스 테라스인포레(테라스포레)와 천안 성거 북천안자이포레스트(성거 자이포레스트) 84타입 34평형, 두 현장의 전체 시공 사진입니다. 현장과 부위를 골라 보세요.</p>
     <div class="project-box">
       <span class="project-label">시공 단지</span>
-      <strong>배방 한성필하우스 테라스인포레</strong>
-      <span class="project-addr">통칭 한성필하우스 테라스포레 · 충남 아산시 배방읍 배방로 78</span>
+      <div class="project-sites">
+        <p><strong>배방 한성필하우스 테라스인포레</strong> <span class="project-addr">통칭 한성필하우스 테라스포레 · 충남 아산시 배방읍 배방로 78</span></p>
+        <p><strong>북천안자이포레스트</strong> <span class="project-addr">성거 자이포레스트 84타입 34평형 · 충남 천안시 서북구 성거읍 성거길 20</span></p>
+      </div>
     </div>
 
     <div class="filters-wrap">
+      <p class="filter-label">시공 현장</p>
+      <div class="filters" id="siteFilters">
+        <button class="filter-btn active" data-site="all">전체 현장</button>
+        <button class="filter-btn" data-site="terras">배방 한성필하우스 테라스포레</button>
+        <button class="filter-btn" data-site="xi">성거 자이포레스트 84타입</button>
+      </div>
+      <p class="filter-label">시공 부위</p>
       <div class="filters" id="filters">
         <button class="filter-btn active" data-cat="전체">전체</button>
-        <button class="filter-btn" data-cat="주방·아일랜드">주방·아일랜드</button>
-        <button class="filter-btn" data-cat="벽체·웨인스코팅">벽체·웨인스코팅</button>
-        <button class="filter-btn" data-cat="도어·중문">도어·중문</button>
-        <button class="filter-btn" data-cat="샷시·디테일">샷시·디테일</button>
       </div>
     </div>
 
@@ -635,32 +663,60 @@
   </div>
 
   <script>
-    const PROJECT = '배방 한성필하우스 테라스인포레(테라스포레)';
+    const SITES = {
+      terras: {
+        label: '배방 한성필하우스 테라스포레',
+        full: '아산 배방 한성필하우스 테라스인포레(테라스포레)'
+      },
+      xi: {
+        label: '성거 자이포레스트 84타입 34평형',
+        full: '천안 성거 북천안자이포레스트(성거 자이포레스트) 84타입 34평형'
+      }
+    };
+    const CAT_ORDER = ['주방·수납', '벽체·몰딩', '도어·중문', '샷시·디테일'];
     const ITEMS = [
-      { src: 'images/kitchen-full.jpg', cat: '주방·아일랜드', title: '테라스포레 화이트 모던 주방 전체 시공', desc: '상하부장·아일랜드·창호까지 일체감 있게 톤 매치한 주방 리폼' },
-      { src: 'images/wainscoting-vanity.jpg', cat: '벽체·웨인스코팅', title: '안방 웨인스코팅·템바보드·파우더룸', desc: '입체 몰딩 벽체와 파우더룸 화장대까지 한 톤으로 정리된 공간' },
-      { src: 'images/stair-wide.jpg', cat: '벽체·웨인스코팅', title: '테라스포레 복층 계단 벽체 & 팬트리 시공', desc: '계단 단차·스위치 주변부 정밀 커팅 및 깔끔한 실리콘 마감' },
-      { src: 'images/island-side.jpg', cat: '주방·아일랜드', title: '아일랜드 웨인스코팅 마감', desc: '몰딩 모서리까지 들뜸 없이 딱 떨어지는 정밀 마감 라인' },
-      { src: 'images/living-wainscoting.jpg', cat: '벽체·웨인스코팅', title: '테라스포레 거실 웨인스코팅 & 샷시', desc: '넓은 벽면과 창호 샷시까지 이음매 티 나지 않는 시공' },
-      { src: 'images/sliding-door.jpg', cat: '도어·중문', title: '유리 포인트 슬라이딩 중문', desc: '도어 프레임과 문틀 틈새 없이 감싼 화이트 랩핑' },
-      { src: 'images/kitchen-u.jpg', cat: '주방·아일랜드', title: 'ㄷ자 주방 하부장 & 빌트인', desc: '오븐·후드 주변부 열과 습기에 강한 내구성 시공' },
-      { src: 'images/room-door-single.jpg', cat: '도어·중문', title: '방문 & 문틀 몰딩 리폼', desc: '구형 문틀도 신축처럼 바꿔주는 깔끔한 도어 필름' },
-      { src: 'images/molding-detail.jpg', cat: '샷시·디테일', title: '몰딩 코너 초근접 디테일', desc: '기포나 겹침 자국 없이 매끈하게 감싸는 보노만의 기술력' },
-      { src: 'images/island-handles.jpg', cat: '주방·아일랜드', title: '아일랜드 하부장 & 브론즈 손잡이', desc: '매트 화이트 필름과 앤틱 브론즈 하드웨어의 고급스러운 조화' },
-      { src: 'images/dishwasher.jpg', cat: '주방·아일랜드', title: '식기세척기 도어 일체화 시공', desc: '빌트인 가전 주변부까지 이질감 없는 컬러 통일' },
-      { src: 'images/room-doors.jpg', cat: '도어·중문', title: '방문 2짝 & 코너 실리콘 마감', desc: '문틀 모서리와 걸레받이 연결부까지 빈틈없는 마무리' },
-      { src: 'images/pantry-door.jpg', cat: '도어·중문', title: '계단 옆 양개 팬트리 도어', desc: '수납장 도어와 벽체 라인을 맞춘 맞춤 시공' },
-      { src: 'images/turning-door.jpg', cat: '도어·중문', title: '다용도실 망입유리 터닝도어', desc: '습기가 많은 공간도 들뜸 없이 튼튼하게 마감' },
-      { src: 'images/stair-wall.jpg', cat: '벽체·웨인스코팅', title: '계단 옆 패브릭 질감 필름', desc: '우드 계단과 어우러지는 은은한 패브릭 텍스처 포인트' },
-      { src: 'images/sash-baseboard.jpg', cat: '샷시·디테일', title: '창호 샷시 & 걸레받이 마감', desc: '창틀과 걸레받이까지 한 톤으로 정리된 깔끔한 룸' }
+      // 아산 배방 한성필하우스 테라스인포레(테라스포레)
+      { src: 'images/kitchen-full.jpg', site: 'terras', cat: '주방·수납', title: '테라스포레 화이트 모던 주방 전체 시공', desc: '상하부장·아일랜드·창호까지 일체감 있게 톤 매치한 주방 리폼' },
+      { src: 'images/wainscoting-vanity.jpg', site: 'terras', cat: '벽체·몰딩', title: '안방 웨인스코팅·템바보드·파우더룸', desc: '입체 몰딩 벽체와 파우더룸 화장대까지 한 톤으로 정리된 공간' },
+      { src: 'images/stair-wide.jpg', site: 'terras', cat: '벽체·몰딩', title: '테라스포레 복층 계단 벽체 & 팬트리 시공', desc: '계단 단차·스위치 주변부 정밀 커팅 및 깔끔한 실리콘 마감' },
+      { src: 'images/island-side.jpg', site: 'terras', cat: '주방·수납', title: '아일랜드 웨인스코팅 마감', desc: '몰딩 모서리까지 들뜸 없이 딱 떨어지는 정밀 마감 라인' },
+      { src: 'images/living-wainscoting.jpg', site: 'terras', cat: '벽체·몰딩', title: '테라스포레 거실 웨인스코팅 & 샷시', desc: '넓은 벽면과 창호 샷시까지 이음매 티 나지 않는 시공' },
+      { src: 'images/sliding-door.jpg', site: 'terras', cat: '도어·중문', title: '유리 포인트 슬라이딩 중문', desc: '도어 프레임과 문틀 틈새 없이 감싼 화이트 랩핑' },
+      { src: 'images/kitchen-u.jpg', site: 'terras', cat: '주방·수납', title: 'ㄷ자 주방 하부장 & 빌트인', desc: '오븐·후드 주변부 열과 습기에 강한 내구성 시공' },
+      { src: 'images/room-door-single.jpg', site: 'terras', cat: '도어·중문', title: '방문 & 문틀 몰딩 리폼', desc: '구형 문틀도 신축처럼 바꿔주는 깔끔한 도어 필름' },
+      { src: 'images/molding-detail.jpg', site: 'terras', cat: '샷시·디테일', title: '몰딩 코너 초근접 디테일', desc: '기포나 겹침 자국 없이 매끈하게 감싸는 보노만의 기술력' },
+      { src: 'images/island-handles.jpg', site: 'terras', cat: '주방·수납', title: '아일랜드 하부장 & 브론즈 손잡이', desc: '매트 화이트 필름과 앤틱 브론즈 하드웨어의 고급스러운 조화' },
+      { src: 'images/dishwasher.jpg', site: 'terras', cat: '주방·수납', title: '식기세척기 도어 일체화 시공', desc: '빌트인 가전 주변부까지 이질감 없는 컬러 통일' },
+      { src: 'images/room-doors.jpg', site: 'terras', cat: '도어·중문', title: '방문 2짝 & 코너 실리콘 마감', desc: '문틀 모서리와 걸레받이 연결부까지 빈틈없는 마무리' },
+      { src: 'images/pantry-door.jpg', site: 'terras', cat: '도어·중문', title: '계단 옆 양개 팬트리 도어', desc: '수납장 도어와 벽체 라인을 맞춘 맞춤 시공' },
+      { src: 'images/turning-door.jpg', site: 'terras', cat: '도어·중문', title: '다용도실 망입유리 터닝도어', desc: '습기가 많은 공간도 들뜸 없이 튼튼하게 마감' },
+      { src: 'images/stair-wall.jpg', site: 'terras', cat: '벽체·몰딩', title: '계단 옆 패브릭 질감 필름', desc: '우드 계단과 어우러지는 은은한 패브릭 텍스처 포인트' },
+      { src: 'images/sash-baseboard.jpg', site: 'terras', cat: '샷시·디테일', title: '창호 샷시 & 걸레받이 마감', desc: '창틀과 걸레받이까지 한 톤으로 정리된 깔끔한 룸' },
+      // 천안 성거 북천안자이포레스트(성거 자이포레스트) 84타입 34평형
+      { src: 'images/xi-living-sash.jpg', site: 'xi', cat: '샷시·디테일', title: '거실 샷시 & 간접조명', desc: '천장 간접조명과 거실 창호가 어우러진 넓은 거실 전면 마감' },
+      { src: 'images/xi-kitchen.jpg', site: 'xi', cat: '주방·수납', title: '주방 상하부장 & 창호', desc: '화이트 상부장과 다크 하부장, 창호까지 톤을 맞춘 주방 전체 시공' },
+      { src: 'images/xi-sound-door.jpg', site: 'xi', cat: '도어·중문', title: '방음실 블랙 도어 & 패널 벽체', desc: '패브릭 방음 패널 벽체와 화이트 슬랫 라인, 매트 블랙 도어의 대비' },
+      { src: 'images/xi-sound-piano.jpg', site: 'xi', cat: '도어·중문', title: '방음실 & 그랜드피아노', desc: '그랜드피아노와 블랙 도어, 유리 파티션까지 한눈에 담은 방음실 전경' },
+      { src: 'images/xi-door-open.jpg', site: 'xi', cat: '도어·중문', title: '열린 방문 & 문틀 마감', desc: '문 안쪽과 문틀, 회색 벽면까지 끊김 없이 이어지는 마감선' },
+      { src: 'images/xi-room-door.jpg', site: 'xi', cat: '도어·중문', title: '대리석 아트월 옆 방문·문틀', desc: '대리석 아트월과 오픈 선반 사이, 반듯하게 마감한 화이트 방문' },
+      { src: 'images/xi-hall-door.jpg', site: 'xi', cat: '도어·중문', title: '냉장고장 옆 방문·문틀 정면', desc: '우드그레이 벽면과 냉장고장 사이 수직을 살린 문과 문틀' },
+      { src: 'images/xi-turning-door.jpg', site: 'xi', cat: '도어·중문', title: '터닝도어 & 화이트 도어틀', desc: '화이트 도어틀과 블랙 프레임이 또렷한 터닝도어' },
+      { src: 'images/xi-entry-hall.jpg', site: 'xi', cat: '도어·중문', title: '현관 중문 & 복도', desc: '현관 중문과 방화문, 복도 도어까지 시선이 곧게 이어지는 현관 복도' },
+      { src: 'images/xi-entry-door-a.jpg', site: 'xi', cat: '도어·중문', title: '비대칭 양개 현관 중문 (안쪽)', desc: '좁은 유리 패널과 넓은 유리 패널이 어우러진 비대칭 양개 중문' },
+      { src: 'images/xi-entry-door-b.jpg', site: 'xi', cat: '도어·중문', title: '비대칭 양개 현관 중문 (정면)', desc: '화이트 프레임과 블랙 아웃라인이 선명한 현관 중문 정면' },
+      { src: 'images/xi-fire-door.jpg', site: 'xi', cat: '도어·중문', title: '현관 방화문 필름 마감', desc: '도어클로저와 디지털 도어락 주변부까지 깔끔하게 감싼 현관 방화문' },
+      { src: 'images/xi-shoe-cabinet.jpg', site: 'xi', cat: '주방·수납', title: '현관 신발장 4도어', desc: '간접조명 아래 4짝 화이트 도어를 일체감 있게 마감한 현관 신발장' },
+      { src: 'images/xi-balcony-window.jpg', site: 'xi', cat: '샷시·디테일', title: '발코니 슬라이딩 창호', desc: '화이트 창호와 손잡이, 창틀까지 깔끔하게 마감한 발코니 창' }
     ];
 
+    let activeSite = 'all';
     let activeCat = '전체';
-    let filtered = ITEMS;
+    let filtered = [];
     let currentIdx = 0;
 
     const gallery = document.getElementById('gallery');
     const countLabel = document.getElementById('countLabel');
+    const siteFilters = document.getElementById('siteFilters');
     const filters = document.getElementById('filters');
     const lightbox = document.getElementById('lightbox');
     const lbImg = document.getElementById('lbImg');
@@ -669,17 +725,29 @@
     const lbDesc = document.getElementById('lbDesc');
     const lbPlace = document.getElementById('lbPlace');
 
+    function siteItems() {
+      return activeSite === 'all' ? ITEMS : ITEMS.filter(i => i.site === activeSite);
+    }
+
+    function renderCatFilters() {
+      const cats = CAT_ORDER.filter(c => siteItems().some(i => i.cat === c));
+      if (activeCat !== '전체' && !cats.includes(activeCat)) activeCat = '전체';
+      filters.innerHTML = ['전체', ...cats].map(cat =>
+        `<button class="filter-btn${cat === activeCat ? ' active' : ''}" data-cat="${cat}">${cat === '전체' ? '전체 부위' : cat}</button>`
+      ).join('');
+    }
+
     function render() {
-      filtered = activeCat === '전체' ? ITEMS : ITEMS.filter(i => i.cat === activeCat);
+      filtered = siteItems().filter(i => activeCat === '전체' || i.cat === activeCat);
       countLabel.textContent = `총 ${filtered.length}건`;
       gallery.innerHTML = filtered.map((item, idx) => `
         <article class="card" data-idx="${idx}">
           <div class="card-img-wrap">
-            <img src="${item.src}" alt="${item.title} — ${PROJECT} 시공" loading="lazy" />
+            <img src="${item.src}" alt="${item.title} — ${SITES[item.site].full} 시공" loading="lazy" />
             <span class="card-tag">${item.cat}</span>
           </div>
           <div class="card-body">
-            <p class="card-site">${PROJECT}</p>
+            <p class="card-site">${SITES[item.site].label}</p>
             <h3 class="card-title">${item.title}</h3>
             <p class="card-desc">${item.desc}</p>
           </div>
@@ -699,7 +767,7 @@
       lbImg.src = item.src;
       lbImg.alt = item.title;
       lbCat.textContent = item.cat;
-      lbPlace.textContent = '시공 현장 · ' + PROJECT;
+      lbPlace.textContent = '시공 현장 · ' + SITES[item.site].full;
       lbTitle.textContent = item.title;
       lbDesc.textContent = item.desc;
       lightbox.classList.add('open');
@@ -710,6 +778,15 @@
       lightbox.classList.remove('open');
       lightbox.setAttribute('aria-hidden', 'true');
     }
+
+    siteFilters.addEventListener('click', (e) => {
+      const btn = e.target.closest('.filter-btn');
+      if (!btn) return;
+      activeSite = btn.dataset.site;
+      siteFilters.querySelectorAll('.filter-btn').forEach(b => b.classList.toggle('active', b === btn));
+      renderCatFilters();
+      render();
+    });
 
     filters.addEventListener('click', (e) => {
       const btn = e.target.closest('.filter-btn');
@@ -730,6 +807,7 @@
       if (e.target === lightbox) closeLightbox();
     });
 
+    renderCatFilters();
     render();
   </script>
 </body>
