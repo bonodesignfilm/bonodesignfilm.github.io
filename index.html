@@ -278,6 +278,11 @@
       word-break: keep-all;
     }
 
+    /* 각 항목은 단어 중간에서 쪼개지지 않게 묶고, 구분점(·)은 뒤따르는 항목과 함께 줄바꿈되게 한다 */
+    .hero-meta-item {
+      white-space: nowrap;
+    }
+
     @media (prefers-color-scheme: dark) {
       .hero-eyebrow { color: #E2C79E; text-shadow: 0 1px 8px rgba(0, 0, 0, 0.65); }
       .hero h1 { color: #FBF7F0; text-shadow: 0 1px 12px rgba(0, 0, 0, 0.7); -webkit-text-stroke: 0.3px #FBF7F0; }
@@ -798,7 +803,7 @@
       <p class="hero-eyebrow">BONO interior film</p>
       <h1>보노인테리어필름</h1>
       <p class="hero-sub">아산·천안 인테리어필름 시공</p>
-      <p class="hero-meta">실내건축기능사 보유 · 2년 무상 A/S(시공 하자 기준) · 무료 방문견적</p>
+      <p class="hero-meta"><span class="hero-meta-item">실내건축기능사 보유</span> <span class="hero-meta-item">· 2년 무상 A/S(시공 하자 기준)</span> <span class="hero-meta-item">· 무료 방문견적</span></p>
       <div class="cta-row">
         <a class="btn btn-primary" href="tel:01035333108">무료 방문견적 상담</a>
         <a class="btn btn-secondary" href="https://www.instagram.com/bonodesignfilm/">인스타그램</a>
